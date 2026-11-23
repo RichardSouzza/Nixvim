@@ -1,7 +1,30 @@
+{ lib, pkgs, ... }:
+
+let
+  inherit (pkgs) fetchFromGitHub;
+  inherit (pkgs.vimUtils) buildVimPlugin;
+
+in
 {
   plugins = {
     gitsigns = {
       enable = true;
+
+      package = (buildVimPlugin {
+        pname = "gitsigns.nvim";
+        version = "2.1.0-unstable-2026-11-18";
+        src = fetchFromGitHub {
+          owner = "RichardSouzza";
+          repo = "gitsigns.nvim";
+          rev = "main";
+          hash = "sha256-wxU2Pylz6z1WW7ogCVh6en/crr6m3cpsXGy70QjeXAs=";
+        };
+        meta = {
+          homepage = "https://github.com/RichardSouzza/gitsigns.nvim";
+          license = lib.licenses.mit;
+        };
+      });
+
       settings = {
         current_line_blame = true;
       };
