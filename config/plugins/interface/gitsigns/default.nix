@@ -17,7 +17,7 @@ in
           owner = "RichardSouzza";
           repo = "gitsigns.nvim";
           rev = "main";
-          hash = "sha256-wxU2Pylz6z1WW7ogCVh6en/crr6m3cpsXGy70QjeXAs=";
+          hash = "sha256-BaimOU8XfzBLCKYPJ4rEfWEJl3gyA0IcwAZQWT0v4TE=";
         };
         meta = {
           homepage = "https://github.com/RichardSouzza/gitsigns.nvim";
